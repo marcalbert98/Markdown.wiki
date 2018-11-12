@@ -10,9 +10,9 @@
 
 # MK14
 
-* Unordered list can use asterisks
-- Or minuses
-+ Or pluses
+* hace ruido
+- hace daño
++ es bonita uwu
 
 
 <https://www.3djuegos.com/foros/tema/9192780/0/armas-equipo-accesorios-ventajas-informacion-modern-warfare-3/>
