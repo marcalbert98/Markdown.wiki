@@ -1,1 +1,1 @@
-[Aqui podras ver algunas armas](https://github.com/marcalbert98/Markdown/wiki/Armas)
+[#ARMAS](https://github.com/marcalbert98/Markdown/wiki/Armas)
