@@ -5,7 +5,7 @@
 | ------------- |:-------------:| -----:|
 | G36C           | [G36C](http://www.armasairsoft.es/imagenes/productos/8b18d9c3db691cefc340d5e51a9efa5d_20090202235623.jpg) | España |
 | G36      | ![AK](https://github.com/marcalbert98/Markdown/blob/master/WikiSources/ak.jpg)|   ESPAÑA |
-| zebra stripes | are neat      |    $1 |
+| ARMA | PIUM PIUM    |    $1 |
 
 
 # MK14
