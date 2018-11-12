@@ -1,1 +1,1 @@
-[I'm an inline-style link](https://www.google.com)
+[Aqui podras ver algunas armas](https://github.com/marcalbert98/Markdown/wiki/Armas)
